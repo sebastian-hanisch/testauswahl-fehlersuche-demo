@@ -98,6 +98,17 @@ with st.container(key="kopf"):
     st.markdown(f"**Bauart {PR.ART_NAMES[st.session_state['art_radio']]}** · Programm {int(st.session_state['program_input'])}")
 st.markdown(TX.INTRO)
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/fehler-einkreisen-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+In einem Programm ist eine Stelle kaputt, und Sie sehen nur, welche Testläufe scheitern. Wer jede Stelle mindestens einmal ausführt, weiß damit noch nicht unbedingt, welche es ist: Stellen, die genau dieselben Testläufe durchlaufen, sehen in jedem Ergebnis gleich aus. Verlangt man, dass jedes Paar von Stellen durch einen Testlauf **getrennt** wird, verschwinden solche Gruppen. Stellen, die kein Testfall des Vorrats trennt, zählt die Demo als eine **Klasse**. Ob man den Fehler dann schneller findet, hängt davon ab, was man zählt. Die Demo rechnet an erfundenen Programmen und sagt nichts über echte Software.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/fehler-einkreisen-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert die Fehlersuche", expanded=True):
     st.markdown(TX.HOW_IT_WORKS)
     st.markdown(TX.METHOD_TABLE)
@@ -335,6 +346,24 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/fehler-einkreisen-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben ist, welcher Test welche Klasse ausführt, und die Ergebnisse der ausgewählten Tests. Gesucht sind eine Testauswahl und eine Rangfolge der Klassen nach Verdacht, mit denen man die fehlerhafte Klasse bald findet.
+
+| Symbol | Bedeutung |
+|---|---|
+| $K$ | Zahl der Klassen |
+| $a_{tc}$ | 1, wenn Test $t$ die Klasse $c$ ausführt |
+| $x_t$ | 1, wenn Test $t$ ausgewählt ist |
+| $F$, $P$ | Zahl der gescheiterten und der bestandenen Tests |
+| $e_f$, $e_p$ | gescheiterte und bestandene Tests, die die Klasse ausführen |
+| $q$ | Wahrscheinlichkeit, dass ein Test mit dem Fehler trotzdem besteht |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/fehler-einkreisen-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(TX.MATH_INTRO)
     st.markdown(TX.MATH_MARKDOWN)
 
