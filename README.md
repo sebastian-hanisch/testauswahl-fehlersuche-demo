@@ -97,7 +97,7 @@ Eine frühere Rechnung (nicht im Repo) mit anderem Zufallsgenerator und Zufallsa
 
 ## Ehrliche Grenzen
 
-* Spektrumbasierte Fehlerlokalisierung, das Testmengenproblem und die Wirkung verkleinerter Testmengen sind bekannte Themen. S. Yoo, X. Xie, F.-C. Kuo, T. Y. Chen und M. Harman (Forschungsbericht RN/14/14, https://coinse.github.io/publications/pdfs/Yoo2014fv.pdf, in Auszügen gelesen) beweisen unter ihren Voraussetzungen, dass es keine Verdachtsformel gibt, die allen anderen nie unterlegen ist. Die Rangordnung einzelner Formeln ist nach ihrer Darstellung von X. Xie, T. Y. Chen, F.-C. Kuo und B. Xu (ACM TOSEM 22(4), 2013, nicht gelesen) bewiesen; die Kette hier ist kein eigener Fund. Eigen sind die Zahlen auf diesen erfundenen Programmen.
+* Spektrumbasierte Fehlerlokalisierung, das Testmengenproblem und die Wirkung verkleinerter Testmengen sind bekannte Themen. S. Yoo, X. Xie, F.-C. Kuo, T. Y. Chen und M. Harman (Forschungsbericht RN/14/14, https://coinse.github.io/publications/pdfs/Yoo2014fv.pdf, in Auszügen gelesen) beweisen unter ihren Voraussetzungen, dass es keine Verdachtsformel gibt, die allen anderen nie unterlegen ist. Nach ihrer Darstellung haben X. Xie, T. Y. Chen, F.-C. Kuo und B. Xu (ACM TOSEM 22(4), 2013; zitiert nach Yoo u. a.) außerdem eine Rangordnung unter 30 Formeln bewiesen; die Demo beansprucht ihre Kette nicht als eigenen Fund. Auch die Gruppen gleicher Spalte sind bekannt: B. Baudry, F. Fleurey und Y. Le Traon (*Improving Test Suites for Efficient Fault Localization*, ICSE 2006, https://inria.hal.science/inria-00542783) nennen Anweisungen, die dieselben Testfälle ausführen, „dynamic basic block“ und wollen die Testmenge so wählen, dass möglichst viele solcher Gruppen entstehen. Eigen sind die Zahlen auf diesen erfundenen Programmen.
 * Die Gegner und die trennende Auswahl kennen die Abdeckung jedes Testfalls vorab.
 * Der Vorsprung hängt am Maß, an q und an der Bauart; er ist nicht als allgemeine Aussage über „trennende Tests“ zu lesen.
 
@@ -106,7 +106,7 @@ Eine frühere Rechnung (nicht im Repo) mit anderem Zufallsgenerator und Zufallsa
 * **Reihenfolge statt Auswahl** (Min-Sum Set Cover): eine andere Zielgröße. U. Feige, L. Lovász, P. Tetali zeigen, dass die gierige Reihenfolge höchstens um den Faktor 4 schlechter ist als die beste (ungewichtet, ein Schritt je Menge; gelesen: Kurzfassung, Einleitung und Beweis der oberen Schranke, https://tetali.math.gatech.edu/PUBLIS/mssc_final.pdf).
 * **Der nächste Test nach den bisherigen Ergebnissen:** siehe [Diagnose als Testfolge](https://github.com/sebastian-hanisch/diagnose-testfolge-demo).
 * **Frei entworfene Prüfungen** wie bei Fehler-korrigierenden Codes, mit denen die untere Schranke erreichbar ist: siehe [Codes als Fragestrategie](https://github.com/sebastian-hanisch/codes-strategie-demo).
-* **Locating und Detecting Arrays:** das Gegenstück für Wertekombinationen statt Codestellen (Literatur, hier nicht umgesetzt).
+* **Locating und Detecting Arrays:** Testpläne, aus deren Ergebnissen sich fehlerhafte Wertekombinationen finden lassen, wenn Zahl und Größe der Kombinationen beschränkt sind, also das Gegenstück für Kombinationen statt Codestellen (C. J. Colbourn, D. W. McClary, *Locating and Detecting Arrays for Interaction Faults*, https://drops.dagstuhl.de/entities/document/10.4230/DagSemProc.09281.3; gelesen: Kurzfassung und Anfang der Einleitung). Hier nicht umgesetzt.
 * Keine Auswahl, die Fehlerpaare trennt, und nichts zu drei oder mehr Fehlern.
 * Zwei Fehler nur mit Ochiai.
 

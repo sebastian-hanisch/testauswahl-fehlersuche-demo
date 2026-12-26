@@ -256,9 +256,9 @@ def chain_note() -> str:
         "den weiteren der Reihe nach höchstens bis zu einer größeren Grenze mindestens gleichauf. In der Messung ohne Fehlalarme war die Kette in "
         f"{c['kette_verletzt']} von {thousands(c['kette_vergleiche'])} Vergleichen verletzt (er folgt aus dem Modell, die Messung prüft nur den Code). "
         f"**Keine Formel ist gegen alle die beste:** Russel-Rao (nur die Zahl gescheiterter Tests mit der Klasse) lag in {thousands(c['rr_besser'])} von {thousands(c['faelle'])} Ziehungen "
-        f"vor Naish2, Naish2 in {thousands(c['naish_besser'])} vor Russel-Rao. Yoo, Xie, Kuo, Chen und Harman (Forschungsbericht RN/14/14, in Auszügen gelesen) beweisen, dass es keine "
-        "Formel gibt, die allen anderen nie unterlegen ist; die Rangordnung zwischen einzelnen Formeln ist nach ihrer Darstellung von Xie, Chen, Kuo und Xu (2013, nicht "
-        "gelesen) bewiesen. Die Kette ist also kein eigener Fund."
+        f"vor Naish2, Naish2 in {thousands(c['naish_besser'])} vor Russel-Rao. Yoo, Xie, Kuo, Chen und Harman (Forschungsbericht RN/14/14, in Auszügen gelesen) beweisen unter ihren Voraussetzungen, dass es keine "
+        "Formel gibt, die allen anderen nie unterlegen ist; nach ihrer Darstellung haben Xie, Chen, Kuo und Xu (2013) außerdem eine Rangordnung unter 30 Formeln bewiesen. "
+        "Die Demo beansprucht die Kette nicht als eigenen Fund."
     )
 
 
@@ -421,5 +421,5 @@ und ohne gescheiterten Test $(K+1)/2$.
 
 **Zwei Fehler.** Ein Test, der $h$ der beiden Fehler ausführt, scheitert mit Wahrscheinlichkeit $1 - q^h$.
 
-**Literatur.** S. Yoo, X. Xie, F.-C. Kuo, T. Y. Chen, M. Harman, Forschungsbericht RN/14/14, https://coinse.github.io/publications/pdfs/Yoo2014fv.pdf (in Auszügen gelesen: Annahmen, Definitionen und der Satz, dass keine Verdachtsformel allen anderen nie unterlegen ist). X. Xie, T. Y. Chen, F.-C. Kuo, B. Xu, ACM TOSEM 22(4), 2013 (nicht gelesen), nach Yoo u. a. zur Rangordnung einzelner Formeln. Spektrumbasierte Fehlerlokalisierung und das Testmengenproblem sind bekannt; eigen sind die Zahlen auf diesen erfundenen Programmen.
+**Literatur.** S. Yoo, X. Xie, F.-C. Kuo, T. Y. Chen, M. Harman, Forschungsbericht RN/14/14, https://coinse.github.io/publications/pdfs/Yoo2014fv.pdf (in Auszügen gelesen: Annahmen, Definitionen und der Satz, dass keine Verdachtsformel allen anderen nie unterlegen ist). X. Xie, T. Y. Chen, F.-C. Kuo, B. Xu, ACM TOSEM 22(4), 2013 (zitiert nach Yoo u. a.: Rangordnung unter 30 Formeln). B. Baudry, F. Fleurey, Y. Le Traon, *Improving Test Suites for Efficient Fault Localization*, ICSE 2006, https://inria.hal.science/inria-00542783: Anweisungen, die dieselben Testfälle ausführen, kann die Diagnose nicht unterscheiden; die Autoren nennen eine solche Gruppe „dynamic basic block“ (hier: Gruppe gleicher Spalte) und wollen die Testmenge so wählen, dass möglichst viele davon entstehen. Spektrumbasierte Fehlerlokalisierung und das Testmengenproblem sind bekannt; eigen sind die Zahlen auf diesen erfundenen Programmen.
 """
